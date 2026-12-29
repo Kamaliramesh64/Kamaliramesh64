@@ -78,15 +78,11 @@
 
 | **Project** | **Description** | **Repository** |
 |---|---|---|
-| 🦋 Enhanced Thyroid Anomaly Prediction | Comparative Autoencoder and LightGBM analysis for thyroid anomaly prediction. | [View Repository](https://github.com/Kamaliramesh64/enhanced-thyroid-anomaly-prediction) |
-
-| **Fundus Eye Disease Detection using OpenCV** | Automated retinal image analysis using CLAHE, blood vessel segmentation, bright lesion detection, and quantitative feature extraction for normal/abnormal classification. | [View Repository](https://github.com/Kamaliramesh64/fundus-eye-disease-detection-opencv) |
-
-| 🛡️ Network Intrusion Detection System (NIDS) | Network intrusion detection project. | [View Repository](https://github.com/Kamaliramesh64/ai-based-network-intrusion-detection-system) |
-| 🚗 Smart Vehicle Service Booking and Maintenance Tracking System | Vehicle service booking and maintenance tracking. | [Repository link pending](#) |
-
-| 🧬 Identification of Disease Associations from Selected Gene Features | Bioinformatics-based disease association project. | [Repository link pending](#) |
-
+| 🦋 **Enhanced Thyroid Anomaly Prediction** | Comparative analysis of Autoencoder and LightGBM models for thyroid anomaly prediction, supported by statistical evaluation. | [View Repository](https://github.com/Kamaliramesh64/enhanced-thyroid-anomaly-prediction) |
+| 👁️ **Fundus Eye Disease Detection using OpenCV** | Automated retinal image analysis using CLAHE, blood vessel segmentation, bright lesion detection, and quantitative feature extraction for normal/abnormal classification. | [View Repository](https://github.com/Kamaliramesh64/fundus-eye-disease-detection-opencv) |
+| 🛡️ **Network Intrusion Detection System (NIDS)** | AI-based network intrusion detection system for identifying and classifying suspicious network activity. | [View Repository](https://github.com/Kamaliramesh64/ai-based-network-intrusion-detection-system) |
+| 🚗 **Smart Vehicle Service Booking and Maintenance Tracking System** | Web-based platform for vehicle service booking and maintenance tracking. | Repository link pending |
+| 🧬 **Identification of Disease Associations from Selected Gene Features** | Bioinformatics-based analysis for identifying disease-associated gene features. | Repository link pending |
 
 
 ## 📊 GitHub Statistics
