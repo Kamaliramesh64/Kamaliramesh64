@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="54" viewBox="0 0 200 54">
+  <rect x="2" y="2" width="196" height="50" rx="25" fill="none" stroke="#E8A6D5" stroke-width="2"/>
+  <rect x="21" y="17" width="26" height="20" rx="3" fill="#E8A6D5"/>
+  <path d="M22 19 L34 29 L46 19" fill="none" stroke="#17121F" stroke-width="2"/>
+  <path d="M65 13 V41" stroke="#E8A6D5" stroke-width="2"/>
+  <text x="80" y="34" font-family="Georgia" font-size="19" fill="#FFFFFF">Email</text>
+</svg>
