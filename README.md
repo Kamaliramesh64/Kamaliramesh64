@@ -13,26 +13,29 @@
 [![Stars](https://img.shields.io/github/stars/Kamaliramesh64?affiliations=OWNER&label=Stars&style=flat&color=B794F4)](https://github.com/Kamaliramesh64?tab=repositories)
 
 
-
 ## 🤝 Connect With Me
 
 <div align="center">
 
-<a href="https://linkedin.com/in/kamali-ramesh-8b35152a2">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-C084FC?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/kamali-ramesh-8b35152a2">
+  <img src="./assets/linkedin.svg" alt="LinkedIn"/>
 </a>
-&nbsp;
 <a href="https://kamaliramesh64.github.io/kamali-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-E8A6D5?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <img src="./assets/portfolio.svg" alt="Portfolio"/>
 </a>
-&nbsp;
 <a href="https://github.com/Kamaliramesh64">
-  <img src="https://img.shields.io/badge/GitHub-Profile-B794F4?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="./assets/github.svg" alt="GitHub"/>
 </a>
-&nbsp;
 <a href="mailto:kamaliramesh64@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-C084FC?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="./assets/email.svg" alt="Email"/>
 </a>
+
+</div>
+
+<p align="center">
+  <b>Thanks for visiting my profile! 💜</b>
+</p>
+
 
 </div>
 
