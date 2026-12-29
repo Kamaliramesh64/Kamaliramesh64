@@ -82,11 +82,14 @@
 | 📚 Library Management & Academic Study Material Portal | Library and academic resource management. | [View](PROJECT_3_URL) |
 | 🧬 Identification of Disease Associations from Selected Gene Features | Bioinformatics-based disease association project. | [View](PROJECT_4_URL) |
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kamaliramesh64&show_icons=true&theme=radical&hide_border=true&bg_color=1A1423&title_color=E8A6D5&icon_color=C084FC&text_color=E9D5FF" alt="GitHub statistics"/>
+<img height="170"
+src="https://github-stats-extended.vercel.app/api?username=Kamaliramesh64&show_icons=true&theme=radical&hide_border=true&bg_color=1A1423&title_color=E8A6D5&icon_color=C084FC&text_color=E9D5FF"
+alt="GitHub statistics"/>
 
 </div>
 
