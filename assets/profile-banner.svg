@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B1938"/>
+      <stop offset="48%" stop-color="#713B70"/>
+      <stop offset="100%" stop-color="#D98AB8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#F5C2E7" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#F5C2E7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="260" fill="url(#glow)"/>
+  <circle cx="180" cy="310" r="200" fill="url(#glow)"/>
+  <path d="M0 255 Q300 180 560 260 T1280 220" fill="none" stroke="#F5C2E7" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M0 275 Q320 205 610 280 T1280 245" fill="none" stroke="#E9D5FF" stroke-opacity=".12" stroke-width="2"/>
+  <text x="640" y="145" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="52" font-weight="700">KAMALI R</text>
+  <text x="640" y="190" text-anchor="middle" fill="#FCE7F3" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">BIOMEDICAL ENGINEERING • AI • TECHNOLOGY</text>
+</svg>
