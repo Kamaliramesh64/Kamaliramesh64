@@ -73,16 +73,17 @@
 
 **Additional tools and technologies:** MicroPython, MATLAB, OpenCV, Thonny IDE and embedded systems.
 
+
 ## 🚀 Featured Projects
 
-| Project | Description | Repository |
+| **Project** | **Description** | **Repository** |
 |---|---|---|
+| 🦋 Enhanced Thyroid Anomaly Prediction | Comparative Autoencoder and LightGBM analysis for thyroid anomaly prediction. | [View Repository](https://github.com/Kamaliramesh64/enhanced-thyroid-anomaly-prediction) |
+| 🛡️ Network Intrusion Detection System (NIDS) | Network intrusion detection project. | [Repository link pending](#) |
+| 🚗 Smart Vehicle Service Booking and Maintenance Tracking System | Vehicle service booking and maintenance tracking. | [Repository link pending](#) |
+| 📚 Library Management & Academic Study Material Portal | Library and academic resource management. | [Repository link pending](#) |
+| 🧬 Identification of Disease Associations from Selected Gene Features | Bioinformatics-based disease association project. | [Repository link pending](#) |
 
-| 🦋 Enhanced Thyroid Anomaly Prediction | Comparative Autoencoder and LightGBM analysis for thyroid anomaly prediction. | [View](https://github.com/Kamaliramesh64/enhanced-thyroid-anomaly-prediction) |
-| 🛡️ Network Intrusion Detection System (NIDS) | Network intrusion detection project. | [View](PROJECT_1_URL) |
-| 🚗 Smart Vehicle Service Booking and Maintenance Tracking System | Vehicle service booking and maintenance tracking. | [View](PROJECT_2_URL) |
-| 📚 Library Management & Academic Study Material Portal | Library and academic resource management. | [View](PROJECT_3_URL) |
-| 🧬 Identification of Disease Associations from Selected Gene Features | Bioinformatics-based disease association project. | [View](PROJECT_4_URL) |
 
 
 ## 📊 GitHub Statistics
