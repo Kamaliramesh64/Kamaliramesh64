@@ -105,15 +105,15 @@ alt="GitHub statistics"/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamaliramesh64&layout=compact&theme=radical&hide_border=true&bg_color=1A1423&title_color=E8A6D5&text_color=E9D5FF" alt="Most used languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kamaliramesh64&layout=compact&theme=radical&hide_border=true&bg_color=1A1423&title_color=E8A6D5&text_color=E9D5FF" alt="Most Used Languages"/>
 
 </div>
 
-## 🐍 GitHub Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kamaliramesh64/Kamaliramesh64/output/snake.svg" width="100%" alt="Contribution animation"/>
+<img src="https://raw.githubusercontent.com/Kamaliramesh64/Kamaliramesh64/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
