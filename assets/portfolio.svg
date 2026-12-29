@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="54" viewBox="0 0 200 54">
+  <rect x="2" y="2" width="196" height="50" rx="25" fill="none" stroke="#E8A6D5" stroke-width="2"/>
+  <circle cx="34" cy="27" r="13" fill="none" stroke="#E8A6D5" stroke-width="2.5"/>
+  <path d="M21 27 H47 M34 14 Q25 27 34 40 M34 14 Q43 27 34 40" fill="none" stroke="#E8A6D5" stroke-width="1.5"/>
+  <path d="M65 13 V41" stroke="#E8A6D5" stroke-width="2"/>
+  <text x="80" y="34" font-family="Georgia" font-size="19" fill="#FFFFFF">Portfolio</text>
+</svg>
