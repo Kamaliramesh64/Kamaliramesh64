@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="54" viewBox="0 0 200 54">
+  <rect x="2" y="2" width="196" height="50" rx="25" fill="none" stroke="#C084FC" stroke-width="2"/>
+  <circle cx="34" cy="27" r="13" fill="#C084FC"/>
+  <path d="M26 25 Q26 17 34 18 Q42 17 42 25 Q42 31 38 33 L39 39 L34 36 L29 39 L30 33 Q26 31 26 25" fill="#17121F"/>
+  <path d="M65 13 V41" stroke="#E8A6D5" stroke-width="2"/>
+  <text x="80" y="34" font-family="Georgia" font-size="19" fill="#FFFFFF">GitHub</text>
+</svg>
