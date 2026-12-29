@@ -1,0 +1,10 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="54" viewBox="0 0 200 54">
+  <rect x="2" y="2" width="196" height="50" rx="25"
+        fill="none" stroke="#C084FC" stroke-width="2"/>
+  <text x="30" y="36" font-family="Arial" font-size="25"
+        font-weight="bold" fill="#C084FC">in</text>
+  <path d="M65 13 V41" stroke="#E8A6D5" stroke-width="2"/>
+  <text x="82" y="34" font-family="Georgia" font-size="19"
+        fill="#FFFFFF">LinkedIn</text>
+</svg>
