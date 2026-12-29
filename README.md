@@ -18,18 +18,23 @@
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://linkedin.com/in/kamali-ramesh-8b35152a2">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-C084FC?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+&nbsp;
 <a href="https://kamaliramesh64.github.io/kamali-portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-E8A6D5?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
+&nbsp;
 <a href="https://github.com/Kamaliramesh64">
   <img src="https://img.shields.io/badge/GitHub-Profile-B794F4?style=flat&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+&nbsp;
+<a href="mailto:kamaliramesh64@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-C084FC?style=flat&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
+</div>
 
 <br/><br/>
 
