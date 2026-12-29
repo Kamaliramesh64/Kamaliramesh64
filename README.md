@@ -79,7 +79,7 @@
 | **Project** | **Description** | **Repository** |
 |---|---|---|
 | 🦋 Enhanced Thyroid Anomaly Prediction | Comparative Autoencoder and LightGBM analysis for thyroid anomaly prediction. | [View Repository](https://github.com/Kamaliramesh64/enhanced-thyroid-anomaly-prediction) |
-| 🛡️ Network Intrusion Detection System (NIDS) | Network intrusion detection project. | [Repository link pending](#) |
+| 🛡️ Network Intrusion Detection System (NIDS) | Network intrusion detection project. | [View Repository](https://github.com/Kamaliramesh64/ai-based-network-intrusion-detection-system) |
 | 🚗 Smart Vehicle Service Booking and Maintenance Tracking System | Vehicle service booking and maintenance tracking. | [Repository link pending](#) |
 | 📚 Library Management & Academic Study Material Portal | Library and academic resource management. | [Repository link pending](#) |
 | 🧬 Identification of Disease Associations from Selected Gene Features | Bioinformatics-based disease association project. | [Repository link pending](#) |
